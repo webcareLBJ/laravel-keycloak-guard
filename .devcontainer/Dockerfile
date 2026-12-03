@@ -1,3 +1,3 @@
-FROM robsontenorio/laravel@sha256:b75ae071c8a2028ad6bc52bd446f1111c362a7ac29ef9b8de026f1f3d3529304
+FROM robsontenorio/laravel@sha256:c3b2624dc09f1a4ea440c87fe3f183c0cdf6d4b35b16bfef55ed4c526aebba4c
 
 
